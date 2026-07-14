@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="UK College">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a3a6b"/>
+      <stop offset="55%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#122544"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0d48a"/>
+      <stop offset="50%" stop-color="#e86c2a"/>
+      <stop offset="100%" stop-color="#ff9a4a"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce7f5"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="36" fill="url(#g1)"/>
+  <circle cx="128" cy="34" r="14" fill="url(#g2)" opacity="0.95"/>
+  <path d="M28 118V46h16.8c9.6 0 15.8 5.2 15.8 13.4 0 5.8-3.2 10-8.2 12.1 6.2 1.8 10.2 7 10.2 14.1 0 9.4-6.8 15.4-17.4 15.4H28zm14.2-41.2h3.4c4.2 0 6.6-2.1 6.6-5.5s-2.4-5.4-6.6-5.4h-3.4v10.9zm0 27.8h4.2c5 0 7.8-2.4 7.8-6.4s-2.8-6.3-7.8-6.3h-4.2v12.7z" fill="url(#g3)"/>
+  <path d="M78 118V46h14.2l18.8 45.2V46H125v72h-14.2L92 70.2V118H78z" fill="url(#g2)"/>
+  <rect x="28" y="128" width="104" height="6" rx="3" fill="url(#g2)" opacity="0.85"/>
+</svg>
